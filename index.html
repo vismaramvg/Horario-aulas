@@ -231,7 +231,7 @@ const scheduleSlots = {
     { time: "08:20 - 09:10", label: "", period: "mora" },
     { time: "09:10 - 10:00", label: "3° Est.Av.", period: "mora" },
     { time: "10:20 - 11:10", label: "2° Est.Av.", period: "mora" },
-    { time: "11:10 - 12:00", label: "", period: "mora" },
+    { time: "11:10 - 12:00", label: "3° Ciencias - MAT", period: "mora" },
     { type: "lunch" },
     { time: "13:30 - 14:20", label: "3° Matemática", period: "tarde" },
     { time: "14:20 - 15:10", label: "3° Est.Av.", period: "tarde" },
@@ -375,7 +375,7 @@ function renderSlots() {
     card.innerHTML = `
       <div class="slot-time">${startTimeStr}</div>
       <div class="slot-info">
-        ${isCurrent ? '<div class="current-badge">⚡ ACONTECENDO AGORA</div>' : ''}
+        ${isCurrent ? '<div class="current-badge">⚡ ACONTECENDO AGORA</div>': ''}
         ${hasClass ? slot.label : '<span class="slot-free">Livre / Vago</span>'}
       </div>
       ${hasClass ? `<div class="checkbox">${checked ? '✓' : ''}</div>` : '<div style="width:30px"></div>'}
